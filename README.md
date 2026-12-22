@@ -21,9 +21,9 @@
 ## 🚀 About Me
 
 - 🎓 B.Tech in **Computer Science & Engineering**, IIIT Bhubaneswar
-- 🌱 Currently learning **MERN Stack**, **System Design**, and **Cloud Technologies**
+- 🌱 Currently learning **Full Stack**, **System Design**, and **Cloud Technologies**
 - 💡 Interested in **Software Development**, **Backend Engineering**, and **Open Source**
-- 🧠 Building projects with **Python, AI/ML, and the MERN stack**
+- 🧠 Building projects with **Python, AI/ML, and the FULL stack**
 - 🤝 Open to learning, collaborating, and contributing to meaningful projects
 
 ---
